@@ -1,6 +1,6 @@
 # 武汉理工大学 3D 校园漫游 · V7
 
-[下载 WHUT-UHD.html（约 254 MB）](https://media.githubusercontent.com/media/dengthunder/whut/main/WHUT-UHD.html)
+[下载 WHUT-UHD.html（约 254 MB）](https://media.githubusercontent.com/media/dengthunder/whut/main/WHUT-UHD.html?download=1)
 
 下载完成后，双击 HTML 文件，用桌面版 Edge 或 Chrome 打开。校园短片已嵌入文件，可离线播放。
 
